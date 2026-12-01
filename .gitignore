@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Temporary pip directories
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+
+# Build and distribution outputs
+build/
+dist/
+release/
+
+# Large model weights and compiled backends (exceed GitHub file size limits)
+models/
+backends/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
