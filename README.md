@@ -30,7 +30,7 @@ Aplicación de escritorio para Windows (desarrollada en Python con **PySide6** y
 Clona el repositorio, entra en la carpeta del proyecto, crea un entorno virtual e instala las dependencias:
 
 ```powershell
-git clone <URL_DE_TU_REPOSITORIO>
+git clone https://github.com/lupas-lupy/LupasAudio2Text
 cd Audio2Text
 
 python -m venv .venv
