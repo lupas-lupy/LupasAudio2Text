@@ -20,7 +20,7 @@ Aplicación de escritorio para Windows (desarrollada en Python con **PySide6** y
 ## Requisitos previos
 
 - **Windows** (64 bits)
-- **Python 3.10+** instalado y añadido al `PATH`
+- **Python 3.12** instalado y añadido al `PATH`
 - **Git**
 
 ---
@@ -33,7 +33,7 @@ Clona el repositorio, entra en la carpeta del proyecto, crea un entorno virtual 
 git clone https://github.com/lupas-lupy/LupasAudio2Text
 cd Audio2Text
 
-python -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
 pip install -r requirements.txt
